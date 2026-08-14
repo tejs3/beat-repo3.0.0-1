@@ -2,16 +2,24 @@
 
 Do **not** commit multi‑GB `.parcel` files into git.
 
-## Publish
+## GitHub Release `v3.3.0-1`
 
-1. Build on lab: `python3 /opt/beat/parcels/build_beat_runtime.py --pack ...`
-2. If file &gt; 2 GiB, split (CORE / APPS) before upload.
-3. Create a GitHub Release `v3.3.0-1` and attach:
-   - `BEAT-3.3.0-1.parcel` (or split parts)
-   - `BEAT-3.3.0-1.parcel.sha256`
-4. BEAT UI Download URL:
-   `https://github.com/tejs3/beat-repo3.0.0-1/releases/latest/download/BEAT-3.3.0-1.parcel`
+https://github.com/tejs3/beat-repo3.0.0-1/releases/tag/v3.3.0-1
 
-## Lab mirror (until Release is up)
+The full parcel is **~3.2 GiB**, which is over GitHub’s **2 GiB** per-asset limit.
+Assets on the release:
+
+- `BEAT-3.3.0-1.parcel.part.00` (~1.9G)
+- `BEAT-3.3.0-1.parcel.part.01` (~1.3G)
+- `BEAT-3.3.0-1.parcel.sha256`
+
+### Reassemble
+
+```bash
+cat BEAT-3.3.0-1.parcel.part.* > BEAT-3.3.0-1.parcel
+sha256sum -c BEAT-3.3.0-1.parcel.sha256
+```
+
+## Lab mirror
 
 `http://10.1.0.191:8080/ui/repo/BEAT-3.3.0-1.parcel`

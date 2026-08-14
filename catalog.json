@@ -6,8 +6,15 @@
   "parcelFile": "BEAT-3.3.0-1.parcel",
   "sha256": "147bf6f766c0ac1555803b345a77fdb8c6898227f764cf48e1b7bc1271503a8b",
   "labMirror": "http://10.1.0.191:8080/ui/repo/BEAT-3.3.0-1.parcel",
+  "releaseTag": "v3.3.0-1",
+  "releasePage": "https://github.com/tejs3/beat-repo3.0.0-1/releases/tag/v3.3.0-1",
   "releaseDownload": "https://github.com/tejs3/beat-repo3.0.0-1/releases/latest/download/BEAT-3.3.0-1.parcel",
-  "note": "Full .parcel is ~3.2G (over GitHub Releases 2GiB/file). Prefer split BEAT-CORE + BEAT-APPS releases, or use labMirror until split.",
+  "releaseParts": [
+    "https://github.com/tejs3/beat-repo3.0.0-1/releases/download/v3.3.0-1/BEAT-3.3.0-1.parcel.part.00",
+    "https://github.com/tejs3/beat-repo3.0.0-1/releases/download/v3.3.0-1/BEAT-3.3.0-1.parcel.part.01"
+  ],
+  "releaseSha256": "https://github.com/tejs3/beat-repo3.0.0-1/releases/download/v3.3.0-1/BEAT-3.3.0-1.parcel.sha256",
+  "note": "Full .parcel is ~3.2G (over GitHub Releases 2GiB/file). Download both .part.* assets and run: cat BEAT-3.3.0-1.parcel.part.* > BEAT-3.3.0-1.parcel. Or use labMirror.",
   "components": [
     {"name": "hadoop-hdfs", "service": "hdfs", "logo": "logos/hdfs.png"},
     {"name": "hadoop-yarn", "service": "yarn", "logo": "logos/yarn.png"},
