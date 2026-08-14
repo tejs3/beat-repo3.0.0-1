@@ -4,10 +4,10 @@
   "format": "BEAT-parcel-2",
   "repo": "https://github.com/tejs3/beat-repo3.0.0-1",
   "parcelFile": "BEAT-3.3.0-1.parcel",
-  "sha256": "539c7f22469c4bb8c6aedac7744c741a1e57f0a200feea4c9a6bf732132bf54b",
+  "sha256": "147bf6f766c0ac1555803b345a77fdb8c6898227f764cf48e1b7bc1271503a8b",
   "labMirror": "http://10.1.0.191:8080/ui/repo/BEAT-3.3.0-1.parcel",
   "releaseDownload": "https://github.com/tejs3/beat-repo3.0.0-1/releases/latest/download/BEAT-3.3.0-1.parcel",
-  "note": "Full .parcel is ~3.1G (over GitHub Releases 2GiB/file). Prefer split BEAT-CORE + BEAT-APPS releases, or use labMirror until split.",
+  "note": "Full .parcel is ~3.2G (over GitHub Releases 2GiB/file). Prefer split BEAT-CORE + BEAT-APPS releases, or use labMirror until split.",
   "components": [
     {"name": "hadoop-hdfs", "service": "hdfs", "logo": "logos/hdfs.png"},
     {"name": "hadoop-yarn", "service": "yarn", "logo": "logos/yarn.png"},
@@ -25,7 +25,7 @@
     {"name": "ranger-admin", "service": "ranger", "logo": "logos/ranger.png"},
     {"name": "ranger-usersync", "service": "ranger", "logo": "logos/ranger.png"},
     {"name": "polaris", "service": "polaris", "logo": "logos/polaris.png"},
-    {"name": "nifi", "service": "nifi", "logo": "logos/nifi.png", "status": "deferred"}
+    {"name": "nifi", "service": "nifi", "logo": "logos/nifi.png"}
   ],
   "activeSymlink": "/opt/beat/parcels/BEAT",
   "stacks": "/opt/beat-manager/stacks/beat/3.3.0/services"
