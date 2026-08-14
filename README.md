@@ -6,10 +6,8 @@ Public parcel + logo repo for **BEAT Manager**.
 
 **Parcels repo:** `https://github.com/tejs3/beat-repo3.0.0-1`
 
-In BEAT Manager → **Stacks & Parcels** → **Parcels** tab:
-1. Paste the URL above → **Save URL**
-2. **Activate** `BEAT-3.3.0-1.parcel` (or download from Releases first)
-3. Create a **new cluster** and Add Service (stacks = XML blueprints; binaries = activated parcel)
+Set the parcel repository URL in BEAT Manager, then Activate. Active parcel symlink:
+`/opt/beat/parcels/BEAT`. Agent/server install packages use a **separate BEAT platform repo** (not listed here).
 
 ## Layout
 
@@ -39,8 +37,8 @@ Until the Release is uploaded, lab mirror:
 
 | | Path on manager | Contents |
 |--|-----------------|----------|
-| **Stacks** | `/opt/beat-manager/stacks/beat/3.3.0/services/` | `metainfo.xml` + config templates only |
-| **Parcels** | `/opt/beat/parcels/BEAT/` | `jars/` + `lib/<component>/` |
+| **Service blueprints** | `/opt/beat-manager/stacks/beat/3.3.0/services/` | role + config templates (internal) |
+| **Parcels** | `/opt/beat/parcels/BEAT/` | `jars/` + `lib/<component>/` (what you install) |
 | **This GitHub repo** | URL in UI | logos + catalog + release downloads |
 
 ## Role-level processes
