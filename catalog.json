@@ -1,0 +1,32 @@
+{
+  "name": "BEAT",
+  "version": "3.3.0-1",
+  "format": "BEAT-parcel-2",
+  "repo": "https://github.com/tejs3/beat-repo3.0.0-1",
+  "parcelFile": "BEAT-3.3.0-1.parcel",
+  "sha256": "539c7f22469c4bb8c6aedac7744c741a1e57f0a200feea4c9a6bf732132bf54b",
+  "labMirror": "http://10.1.0.191:8080/ui/repo/BEAT-3.3.0-1.parcel",
+  "releaseDownload": "https://github.com/tejs3/beat-repo3.0.0-1/releases/latest/download/BEAT-3.3.0-1.parcel",
+  "note": "Full .parcel is ~3.1G (over GitHub Releases 2GiB/file). Prefer split BEAT-CORE + BEAT-APPS releases, or use labMirror until split.",
+  "components": [
+    {"name": "hadoop-hdfs", "service": "hdfs", "logo": "logos/hdfs.png"},
+    {"name": "hadoop-yarn", "service": "yarn", "logo": "logos/yarn.png"},
+    {"name": "hadoop", "service": "hadoop", "logo": "logos/hadoop.png"},
+    {"name": "zookeeper", "service": "zookeeper", "logo": "logos/zookeeper.png"},
+    {"name": "hive", "service": "hive", "logo": "logos/hive.png"},
+    {"name": "hbase", "service": "hbase", "logo": "logos/hbase.png"},
+    {"name": "spark", "service": "spark", "logo": "logos/spark.png"},
+    {"name": "kafka", "service": "kafka", "logo": "logos/kafka.png"},
+    {"name": "solr", "service": "solr", "logo": "logos/solr.png"},
+    {"name": "flink", "service": "flink", "logo": "logos/flink.png"},
+    {"name": "iceberg", "service": "iceberg", "logo": "logos/iceberg.png"},
+    {"name": "ozone", "service": "ozone", "logo": "logos/ozone.png"},
+    {"name": "knox", "service": "knox", "logo": "logos/knox.png"},
+    {"name": "ranger-admin", "service": "ranger", "logo": "logos/ranger.png"},
+    {"name": "ranger-usersync", "service": "ranger", "logo": "logos/ranger.png"},
+    {"name": "polaris", "service": "polaris", "logo": "logos/polaris.png"},
+    {"name": "nifi", "service": "nifi", "logo": "logos/nifi.png", "status": "deferred"}
+  ],
+  "activeSymlink": "/opt/beat/parcels/BEAT",
+  "stacks": "/opt/beat-manager/stacks/beat/3.3.0/services"
+}

@@ -1,0 +1,6 @@
+*.parcel
+*.tar.gz
+*.tgz
+*.zip
+.env
+.DS_Store

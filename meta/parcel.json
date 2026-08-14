@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "BEAT",
+  "version": "3.3.0-1",
+  "displayName": "BEAT Runtime",
+  "setActiveSymlink": true,
+  "provides": ["beat", "hadoop", "hdfs", "yarn"],
+  "scripts": {"defines": "beat_env.sh"},
+  "format": "BEAT-parcel-2",
+  "builtFor": "beat-manager",
+  "repo": "https://github.com/tejs3/beat-repo3.0.0-1"
+}
